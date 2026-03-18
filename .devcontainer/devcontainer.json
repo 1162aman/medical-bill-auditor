@@ -1,0 +1,6 @@
+{
+  "name": "Medical Bill Auditor",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "forwardPorts": [8000, 5173],
+  "postCreateCommand": "bash setup.sh"
+}
